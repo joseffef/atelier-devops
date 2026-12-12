@@ -15,3 +15,8 @@ test("mentions", () => {
     assert.strictEqual(mention(12), "Assez bien");
     assert.strictEqual(mention(9.99), "Non validé");
 });
+
+test("mention Excellent pour une moyenne supérieure ou égale à 18", () => {
+    assert.strictEqual(mention(18), "Excellent");
+    assert.strictEqual(mention(19.5), "Excellent");
+});
